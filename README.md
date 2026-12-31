@@ -49,7 +49,12 @@ Keep the `.json` files that Takeout creates next to each photo. They hold the ch
 
 - `index.html` redirects to the current version of the app
 - `Photo-Mapper_X.Y.html` is the app itself, a single self-contained file (Leaflet and exif-js are loaded from a CDN)
+- `LICENSE` is the MIT license
 
 ## Author
 
 Tony Gozdz (ASG49)
+
+## License
+
+MIT License. See the [LICENSE](LICENSE) file.
